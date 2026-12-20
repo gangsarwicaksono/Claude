@@ -1,7 +1,16 @@
 # Claude Skills
-Skill yang bisa dipakai pada claude.ai untuk memudahkan dalam pencarian informasi atau melaksanakan tugas tertentu. 
-Instalasi: Unggah skill lewat menu 'Upload a plugin/skill'. Mendukung format .skill, .zip, atau .md (wajib memuat SKILL.md atau .claude-plugin/plugin.json).
- 
-# darurat.skill
-Untuk mengakses kontak darurat seluruh Indonesia (polisi, damkar, ambulans, Basarnas, BPBD/BNPB, dan layanan daerah).
-Pemicu: Aktif otomatis saat pesan diawali/berisi kata "darurat" (misalnya: "darurat Bandung", "/darurat Medan"), menanyakan nomor darurat, atau melaporkan kebakaran, kecelakaan, kriminalitas, orang hilang, dan bencana.
+
+A collection of custom skills for [claude.ai](https://claude.ai) designed to streamline information retrieval and automate specific tasks.
+
+## Installation
+
+1. Go to the **Upload a plugin/skill** menu on claude.ai.
+2. Upload your desired skill file.
+3. Supported formats: `.skill`, `.zip`, or `.md` (must include `SKILL.md` or `.claude-plugin/plugin.json`).
+
+## Available Skills
+
+### `darurat.skill`
+Provides instant access to emergency contact numbers across Indonesia—including police, fire department (*damkar*), ambulance, Basarnas, BPBD/BNPB, and local regional services.
+
+* **Triggers:** Activates automatically when a message starts with or contains `"darurat"` (e.g., `"darurat Bandung"`, `"/darurat Medan"`), asks for emergency numbers, or reports fires, accidents, crimes, missing persons, and disasters.
